@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homeroll — Support</title>
+<meta name="description" content="Help and contact for Homeroll, the iPhone photo backup to your own NAS.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14151a;--muted:#5d6170;--line:#e6e7ee;--card:#f6f7fb;--a:#4d94ff;--b:#6e66f2}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0e13;--fg:#f2f3f7;--muted:#a3a7b8;--line:#23252f;--card:#16181f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:40px 22px 72px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:36px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:16px}
+nav a:hover{color:var(--fg)}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:21px;letter-spacing:-.01em;margin:38px 0 8px}
+p,li{color:var(--fg)}
+.lead{color:var(--muted);font-size:19px;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:22px 0}
+.card p{margin:0}
+a{color:var(--a)}
+ul{padding-left:22px}
+li{margin:6px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a class="brand" href="./">Homeroll</a>
+<nav><a href="privacy.html">Privacy</a><a href="es/" lang="es">Español</a></nav>
+</header>
+
+<h1>Homeroll support</h1>
+<p class="lead">Homeroll backs up the photos and videos on your iPhone to your own NAS, with no cloud in between.</p>
+
+<div class="card"><p>Questions or problems? Write to <a href="mailto:hola@samuelcheca.com">hola@samuelcheca.com</a>. A person reads every message.</p></div>
+
+<h2>What you need</h2>
+<ul>
+<li>An iPhone with iOS 27 or later.</li>
+<li>A QNAP NAS with WebDAV over HTTPS turned on, and a user with permission to write to a shared folder.</li>
+<li>To back up away from home: a way to reach your NAS from outside, such as Tailscale.</li>
+</ul>
+
+<h2>Getting started</h2>
+<ul>
+<li>Open Homeroll on the same Wi-Fi as your NAS. The app looks for it on your network; you can also type its address (for example <code>https://192.168.1.20:5001</code>).</li>
+<li>Check that the certificate fingerprint shown in the app matches the one on your NAS, and enter your NAS user name and password.</li>
+<li>Choose the shared folder and allow access to your photos. From then on every new photo is backed up automatically.</li>
+</ul>
+
+<h2>Common questions</h2>
+<p><strong>Where do my photos end up?</strong><br>In the folder you chose, inside <code>Homeroll / name of your iPhone / year / month</code>, as full original files.</p>
+<p><strong>Does Homeroll delete anything?</strong><br>Never on its own. Deleting a photo on your iPhone leaves its copy on the NAS. In Photos you can choose backed-up photos and remove only their copy from the NAS, after confirming; your iPhone is never touched.</p>
+<p><strong>The backup has stopped.</strong><br>Check that the NAS is on and reachable, and that WebDAV over HTTPS is still enabled. If the certificate of your NAS has changed, Homeroll pauses the backup until you review it.</p>
+<p><strong>How do I stop using a NAS?</strong><br>Open the NAS screen and choose “Disconnect this NAS”. The app forgets the address, user name and password stored on your iPhone. Nothing is changed on the NAS.</p>
+
+<h2>Homeroll Pro</h2>
+<p>The first 500 photos and videos are free. Homeroll Pro removes the limit, either with a one-time lifetime purchase or with a yearly subscription.</p>
+<ul>
+<li><strong>Restore a purchase:</strong> open Settings &gt; Go Pro in the app and tap “Restore purchases”.</li>
+<li><strong>Cancel the subscription:</strong> on your iPhone, open Settings &gt; your name &gt; Subscriptions. It stays active until the end of the period you have paid for.</li>
+<li><strong>Refunds</strong> are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<footer>© 2026 Samuel Checa · <a href="./">Support</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>

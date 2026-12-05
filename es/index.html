@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homeroll — Soporte</title>
+<meta name="description" content="Ayuda y contacto de Homeroll, la copia de las fotos del iPhone a tu propio NAS.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14151a;--muted:#5d6170;--line:#e6e7ee;--card:#f6f7fb;--a:#4d94ff;--b:#6e66f2}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0e13;--fg:#f2f3f7;--muted:#a3a7b8;--line:#23252f;--card:#16181f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:40px 22px 72px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:36px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:16px}
+nav a:hover{color:var(--fg)}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:21px;letter-spacing:-.01em;margin:38px 0 8px}
+p,li{color:var(--fg)}
+.lead{color:var(--muted);font-size:19px;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:22px 0}
+.card p{margin:0}
+a{color:var(--a)}
+ul{padding-left:22px}
+li{margin:6px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a class="brand" href="./">Homeroll</a>
+<nav><a href="privacy.html">Privacidad</a><a href="../" lang="en">English</a></nav>
+</header>
+
+<h1>Soporte de Homeroll</h1>
+<p class="lead">Homeroll copia las fotos y los vídeos de tu iPhone a tu propio NAS, sin pasar por ninguna nube.</p>
+
+<div class="card"><p>¿Dudas o problemas? Escribe a <a href="mailto:hola@samuelcheca.com">hola@samuelcheca.com</a>. Cada mensaje lo lee una persona.</p></div>
+
+<h2>Qué necesitas</h2>
+<ul>
+<li>Un iPhone con iOS 27 o posterior.</li>
+<li>Un NAS QNAP con WebDAV por HTTPS activado y un usuario con permiso para escribir en una carpeta compartida.</li>
+<li>Para copiar fuera de casa: una forma de llegar a tu NAS desde fuera, como Tailscale.</li>
+</ul>
+
+<h2>Primeros pasos</h2>
+<ul>
+<li>Abre Homeroll en la misma Wi-Fi que tu NAS. La app lo busca en tu red; también puedes escribir su dirección (por ejemplo <code>https://192.168.1.20:5001</code>).</li>
+<li>Comprueba que la huella del certificado que enseña la app coincide con la de tu NAS y escribe tu usuario y tu contraseña del NAS.</li>
+<li>Elige la carpeta compartida y permite el acceso a tus fotos. A partir de ahí, cada foto nueva se copia sola.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Dónde quedan mis fotos?</strong><br>En la carpeta que elegiste, dentro de <code>Homeroll / nombre de tu iPhone / año / mes</code>, como archivos originales completos.</p>
+<p><strong>¿Homeroll borra algo?</strong><br>Nunca por su cuenta. Si borras una foto en el iPhone, su copia sigue en el NAS. En Fotos puedes elegir fotos ya copiadas y quitar solo su copia del NAS, después de confirmarlo; en el iPhone no se toca nada.</p>
+<p><strong>La copia se ha parado.</strong><br>Comprueba que el NAS está encendido y accesible, y que WebDAV por HTTPS sigue activado. Si el certificado de tu NAS ha cambiado, Homeroll detiene la copia hasta que lo revises.</p>
+<p><strong>¿Cómo dejo de usar un NAS?</strong><br>Abre la pantalla del NAS y elige «Desconectar este NAS». La app olvida la dirección, el usuario y la contraseña guardados en tu iPhone. En el NAS no se cambia nada.</p>
+
+<h2>Homeroll Pro</h2>
+<p>Las primeras 500 fotos y vídeos son gratis. Homeroll Pro quita el límite, con un solo pago para siempre o con una suscripción anual.</p>
+<ul>
+<li><strong>Restaurar una compra:</strong> abre Ajustes &gt; Hazte Pro en la app y toca «Restaurar compras».</li>
+<li><strong>Cancelar la suscripción:</strong> en tu iPhone, abre Ajustes &gt; tu nombre &gt; Suscripciones. Sigue activa hasta el final del periodo que ya has pagado.</li>
+<li><strong>Los reembolsos</strong> los gestiona Apple en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<footer>© 2026 Samuel Checa · <a href="./">Soporte</a> · <a href="privacy.html">Política de privacidad</a></footer>
+</main>
+</body>
+</html>
